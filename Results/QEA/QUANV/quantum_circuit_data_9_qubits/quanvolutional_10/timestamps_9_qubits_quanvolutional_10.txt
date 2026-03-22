@@ -1,3 +1,0 @@
-Program started at time 1480000 ns
-Program ended at time 58804000 ns
-Execution time = 57324000 ns
