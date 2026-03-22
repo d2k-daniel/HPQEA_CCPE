@@ -1,0 +1,28 @@
+ET_QFT_3_qubits: 1448,
+ET_QFT_4_qubits: 2976,
+ET_QFT_5_qubits: 5516 ns
+ET_QFT_6_qubits: 11180 ns
+ET_QFT_7_qubits: 22952 ns
+ET_QFT_8_qubits: 51896 ns
+ET_QFT_9_qubits: 117908 ns
+ET_QFT_10_qubits: 280068 ns
+ET_QFT_11_qubits: 652544 ns
+ET_QFT_12_qubits: 1543568 ns
+ET_QFT_13_qubits: 3566252 ns
+ET_QFT_14_qubits: 8284508 ns
+ET_QFT_15_qubits: 18856088 ns
+ET_QFT_16_qubits: 43026792 ns
+ET_QFT_17_qubits: 96574148 ns
+ET_QFT_18_qubits: 217099700 ns
+ET_QFT_19_qubits: 481607984 ns
+ET_QFT_20_qubits: 14398105288 ns
+ET_QFT_21_qubits: 31441654628 ns
+ET_QFT_22_qubits: 68872503608 ns
+ET_QFT_23_qubits: 149381577844 ns
+ET_QFT_24_qubits: 324827390460 ns
+ET_QFT_25_qubits: 700418296616 ns
+ET_QFT_26_qubits: 1513522355692 ns
+ET_QFT_27_qubits: 3237848259856 ns
+ET_QFT_28_qubits: 6958259105152 ns
+ET_QFT_29_qubits: 14890674485025 ns 
+ET_QFT_30_qubits: 31866043397954 ns

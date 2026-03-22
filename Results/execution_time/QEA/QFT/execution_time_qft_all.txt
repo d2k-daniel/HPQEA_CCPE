@@ -1,0 +1,15 @@
+ET_QFT_3_qubits: 1904 ns
+ET_QFT_4_qubits: 4692 ns
+ET_QFT_5_qubits: 10264 ns
+ET_QFT_6_qubits: 25060 ns
+ET_QFT_7_qubits: 59368 ns
+ET_QFT_8_qubits: 149172 ns
+ET_QFT_9_qubits: 361112 ns
+ET_QFT_10_qubits: 891972 ns
+ET_QFT_11_qubits: 2125960 ns
+ET_QFT_12_qubits: 5101204 ns
+ET_QFT_13_qubits: 11896120 ns
+ET_QFT_14_qubits: 27817380 ns
+ET_QFT_15_qubits: 63637160 ns
+ET_QFT_16_qubits: 145791348 ns
+ET_QFT_17_qubits: 328379608 ns
